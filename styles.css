@@ -1,0 +1,300 @@
+.blue { background-color: #cbd7f0; }
+.orange { background-color: #f9eada; }
+.green { background-color: #eaf1de; }
+.white { background-color: white; }
+
+.blue, .green, .orange, .white, body {
+    border: 1px solid black;
+}
+
+.content_div { padding: 5px; }
+
+#page {
+    display: grid;
+    grid-template-areas:
+        "block1 block1 block1 block1"
+        "block2 block3 block3 block4"
+        "block5 block3 block3 block4"
+        "block6 block6 block6 block4";
+    grid-template-columns: 16em 1fr 1fr 16em;
+    grid-template-rows: auto 1fr 1fr auto;
+    gap: 2px;
+    min-height: 97vh;
+    min-width: 1250px;
+}
+
+#block1 { grid-area: block1; }
+#block2 { grid-area: block2; }
+#block3 { grid-area: block3; }
+#block4 { grid-area: block4; }
+#block5 { grid-area: block5; }
+#block6 { grid-area: block6; justify-items: right; }
+
+#block2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+}
+
+#block2 h4 {
+    text-align: center;      
+}
+
+#block2 ul {
+    padding-left: 1em;       
+    text-align: left;        
+}
+
+#block2 li{
+    margin-bottom: 3vh;
+}
+
+#block5 h2 {
+    text-align: center;      
+    margin-bottom: 0.5em;
+}
+
+#block5 h4 {
+    padding-left: 1em;       
+    text-align: left;        
+}
+
+#block5 ol {
+    padding-left: 1em;       
+    text-align: left;        
+    list-style-position: inside;
+}
+
+#block5 li{
+    margin-bottom: 2vh;
+}
+
+#block4 li{
+    margin-bottom: 0.7vh;
+    list-style-position: inside;
+}
+
+#block1, #block6 {
+    display: flex;
+    align-items: center;   
+    justify-content: space-between; 
+    padding: 1em; 
+}
+
+#block1 h1, #block6 h2, #block6 p {
+    margin: 0; 
+}
+
+body {
+    padding: 0;
+    margin: 1vh 1vw;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.teams_image {
+    width: 200px;
+    display: block;
+    margin: auto;
+}
+
+#x, #y {
+    padding: 0 1em;
+    margin: 1em;
+    width: fit-content;
+    align-content: center;
+
+    background-color: white;
+    border: 1px solid black;
+}
+
+#x {
+    justify-self: right;
+}
+
+#y {
+    justify-self: left;
+}
+
+.content_div {
+    padding: 5px;
+}
+
+#block3 {
+    padding: 2em;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    font-size: 1.3rem;
+    line-height: 1.35;
+    display: flex;
+    flex-direction: column;
+    padding: 2em 2em 0.5em;
+}
+
+#block3-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;            
+    margin-bottom: 1.7em;
+}
+
+#block3 #logo {
+    height: auto;
+    max-width: 70%;
+}
+
+#block3-title {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+#block3 p {
+    margin-bottom: 1em;
+    text-align: justify;
+}
+
+#block3 ol {
+    padding-left: 1.2em;
+    margin: 0.5em 0;
+}
+
+#block3 li {
+    margin-bottom: 0.6em;
+}
+
+#block3 img#manufactures {
+    display: block;
+    align-self: center;
+    margin-top: auto;   
+    margin-bottom: 0;   
+    width: 550px;
+    height: 95px;
+}
+
+#history{
+    max-width: 25%;
+}
+
+/* для телефону */
+@media screen and (max-width: 1200px) {
+
+    body {
+        margin: 0;
+        font-size: 18px;
+    }
+
+    #page {
+        display: block;
+        min-width: 100%;
+        min-height: unset;
+    }
+
+    #block1, #block6 {
+        flex-direction: column; 
+        align-items: center;
+        text-align: center;
+    }
+
+    #block3 {
+        padding: 1em; 
+        font-size: 2.5rem; 
+        line-height: 1.5;    
+    }
+
+    #block3-header {
+        flex-direction: column;
+    }
+
+    #block3 #logo {
+        max-width: 100%; 
+    }
+
+    #block2 li{
+        margin-bottom: 1vh;
+    }
+
+    #block4, #block5 ol {
+        text-align: center;
+    }
+
+    #manufactures {
+        width: 100% !important;  
+        height: auto !important; 
+    }
+}   
+
+
+
+
+
+/* ========================= */
+/*     ACCORDION STYLES      */
+/* ========================= */
+
+.accordion {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.accordion-item {
+    border-bottom: 1px solid #ddd;
+}
+
+.accordion-item:last-child {
+    border-bottom: none;
+}
+
+.accordion-header {
+    width: 100%;
+    padding: 12px 16px;
+    background: #f1f5f9;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.accordion-header::after {
+    content: "+";
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.accordion-header.open::after {
+    content: "−";
+}
+
+.accordion-body {
+    padding: 12px 16px;
+    background: white;
+    display: none;
+    line-height: 1.4;
+}
+
+.accordion-body.active {
+    display: block;
+}
+
+.accordion-body {
+    padding: 12px 16px;
+    background: white;
+    line-height: 1.4;
+
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+
+    max-width: 100%;
+}
